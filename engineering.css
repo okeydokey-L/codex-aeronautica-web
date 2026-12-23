@@ -1,0 +1,35 @@
+.area-fill{height:auto;min-height:36px;font-size:12px;margin-top:8px;border-radius:0}
+.parameter-input>.extra-actions{margin-top:16px;margin-bottom:0}
+.rib-options{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:16px}
+.rib-options label{min-height:44px}
+.rib-options input{flex-shrink:0}
+.rib-output>.input-grid{margin-bottom:16px}
+.cg-scale{display:block;width:100%;max-width:760px;height:auto;margin-top:16px;background:#efe3c8;border:1px solid #c9b693}
+.cg-scale+.tool-note{margin-top:10px}
+.trim-controls{margin-top:24px;padding-top:20px;border-top:1px dashed #b39e7c}
+.trim-controls h3{font-family:Georgia,'Songti SC','STSong','SimSun',serif;font-size:17px;font-weight:700;margin-bottom:14px;color:#2b1d11}
+.trim-result{margin-top:16px;color:#8a531e;font-weight:600;line-height:1.6}
+.plot-panel>svg{touch-action:pan-y}
+.curve-readout{display:block;min-height:2.2em;color:#533c26;font-size:12.5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.plot-panel .input-grid{align-items:end}
+.plot-panel .check{min-height:44px}
+.result strong{overflow-wrap:anywhere}
+.gallery-backup{
+ display:grid;
+ grid-template-columns:max-content minmax(0,1fr);
+ align-items:end;
+ gap:12px 24px;
+ margin-bottom:20px;
+}
+.gallery-backup>button{justify-self:start;min-height:44px}
+@media(max-width:600px){
+ .gallery-backup{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .cg-table table{table-layout:fixed}
+ .cg-table th,.cg-table td{padding:7px 3px}
+ .cg-table th:first-child,.cg-table td:first-child{min-width:0;width:34%}
+ .cg-table th:last-child{width:48px}
+ .cg-table td input,.cg-table td:first-child input{min-width:0;padding:8px 5px}
+ .cg-table td:last-child button{min-width:0;padding:6px;font-size:12px}
+}

@@ -1,0 +1,43 @@
+{
+  "portrait": "/media/portrait-0.webp",
+  "decor": [
+    "/media/decor-0.webp",
+    "/media/decor-1.webp",
+    "/media/decor-2.webp",
+    "/media/decor-3.webp"
+  ],
+  "marquee": [
+    "/media/marquee-0.webp",
+    "/media/marquee-1.webp",
+    "/media/marquee-2.webp",
+    "/media/marquee-3.webp",
+    "/media/marquee-4.webp",
+    "/media/marquee-5.webp",
+    "/media/marquee-6.webp",
+    "/media/marquee-7.webp",
+    "/media/marquee-8.webp",
+    "/media/marquee-9.webp",
+    "/media/marquee-10.webp",
+    "/media/marquee-11.webp",
+    "/media/marquee-12.webp",
+    "/media/marquee-13.webp",
+    "/media/marquee-14.webp",
+    "/media/marquee-15.webp",
+    "/media/marquee-16.webp",
+    "/media/marquee-17.webp",
+    "/media/marquee-18.webp",
+    "/media/marquee-19.webp",
+    "/media/marquee-0.webp"
+  ],
+  "projects": [
+    "/media/projects-0.webp",
+    "/media/projects-1.webp",
+    "/media/projects-2.webp",
+    "/media/projects-3.webp",
+    "/media/projects-4.webp",
+    "/media/projects-5.webp",
+    "/media/projects-6.webp",
+    "/media/projects-7.webp",
+    "/media/projects-8.webp"
+  ]
+}

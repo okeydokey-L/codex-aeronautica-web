@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520">
+  <defs>
+    <clipPath id="aero-top-wing">
+      <path d="M 55 194 Q 49 197 49 205 L 49 235 Q 49 243 56 246 L 254 275 L 306 275 L 504 246 Q 511 243 511 235 L 511 205 Q 511 197 505 194 L 306 174 L 254 174 Z" />
+    </clipPath>
+    <clipPath id="aero-top-fuselage">
+      <path d="M 267 96 Q 280 88 293 96 L 303 156 L 302 252 L 285 456 L 275 456 L 258 252 L 257 156 Z" />
+    </clipPath>
+    <clipPath id="aero-top-hstab">
+      <path d="M 200 412 L 274 394 L 286 394 L 360 412 Q 364 414 364 419 L 364 437 Q 364 442 359 443 L 286 452 L 274 452 L 201 443 Q 196 442 196 437 L 196 419 Q 196 414 200 412 Z" />
+    </clipPath>
+    <clipPath id="aero-side-fuselage">
+      <path d="M 554 249 Q 576 241 614 239 L 696 239 L 766 244 L 916 254 L 916 266 L 766 278 L 696 283 L 614 283 Q 576 280 554 271 Z" />
+    </clipPath>
+    <clipPath id="aero-side-vstab">
+      <path d="M 848 252 L 882 184 Q 886 180 892 181 L 914 185 L 918 256 Z" />
+    </clipPath>
+    <linearGradient id="aero-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="aero-canopy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334f6b" />
+      <stop offset="48%" stop-color="#141e29" />
+      <stop offset="100%" stop-color="#090e14" />
+    </linearGradient>
+    <pattern id="bp-grid-a" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b222b" stroke-width="1" />
+    </pattern>
+    <filter id="soft-shadow-a" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <rect width="960" height="520" fill="#0e1217" rx="16" />
+  <rect width="960" height="520" fill="url(#bp-grid-a)" rx="16" />
+
+  <g stroke="#263240" stroke-width="1" fill="none">
+    <line x1="49" y1="58" x2="511" y2="58" stroke-dasharray="3 4" />
+    <line x1="49" y1="52" x2="49" y2="64" />
+    <line x1="511" y1="52" x2="511" y2="64" />
+    <line x1="280" y1="68" x2="280" y2="468" stroke-dasharray="6 5" opacity="0.55" />
+  </g>
+  <g fill="#7d8a99" font-family="system-ui, sans-serif" font-size="11" letter-spacing="1.4">
+    <text x="36" y="36">TOP VIEW / 俯视图 · 1.1m AEROBATIC SPORT</text>
+    <text x="280" y="52" text-anchor="middle" fill="#5e7085" font-size="10">SPAN 1100 mm</text>
+    <text x="548" y="152">SIDE PROFILE / 侧视图 (1:1 同比例)</text>
+    <text x="36" y="494">ZHANYI AEROLAB · LIVERY STUDIO · NACA 0012</text>
+  </g>
+
+  <!-- TOP VIEW (scale 420px = 1.0m, span 462px, length 360px) -->
+  <g filter="url(#soft-shadow-a)">
+    <ellipse cx="280" cy="84" rx="60" ry="3.8" fill="#2b333d" stroke="#64748b" stroke-width="1.2" />
+    <path d="M 269 96 Q 280 68 291 96 Z" fill="#4cb3f0" stroke="#121820" stroke-width="1.3" />
+
+    <!-- Symmetric Mid-Wing (behind fuselage centerline in mid-wing) -->
+    <g clip-path="url(#aero-top-wing)">
+      <rect x="44" y="170" width="472" height="110" fill="#dce4e8" />
+      <rect x="44" y="170" width="52" height="110" fill="#4cb3f0" />
+      <rect x="464" y="170" width="52" height="110" fill="#4cb3f0" />
+      <rect x="44" y="170" width="472" height="110" fill="url(#aero-gloss)" />
+      <line x1="50" y1="205" x2="510" y2="205" stroke="#182028" stroke-width="1" opacity="0.22" />
+      <!-- Large 3D aerobatic ailerons -->
+      <line x1="62" y1="229" x2="246" y2="251" stroke="#182028" stroke-width="1.2" opacity="0.48" />
+      <line x1="498" y1="229" x2="314" y2="251" stroke="#182028" stroke-width="1.2" opacity="0.48" />
+      <text x="165" y="232" text-anchor="middle" fill="#121820" font-family="system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="2.2">ZY-001</text>
+    </g>
+    <path d="M 55 194 Q 49 197 49 205 L 49 235 Q 49 243 56 246 L 254 275 L 306 275 L 504 246 Q 511 243 511 235 L 511 205 Q 511 197 505 194 L 306 174 L 254 174 Z" fill="none" stroke="#182028" stroke-width="1.9" />
+
+    <!-- H-Stab -->
+    <g clip-path="url(#aero-top-hstab)">
+      <rect x="192" y="390" width="176" height="66" fill="#dce4e8" />
+      <rect x="192" y="390" width="28" height="66" fill="#4cb3f0" />
+      <rect x="340" y="390" width="28" height="66" fill="#4cb3f0" />
+      <rect x="192" y="390" width="176" height="66" fill="url(#aero-gloss)" />
+    </g>
+    <path d="M 200 412 L 274 394 L 286 394 L 360 412 Q 364 414 364 419 L 364 437 Q 364 442 359 443 L 286 452 L 274 452 L 201 443 Q 196 442 196 437 L 196 419 Q 196 414 200 412 Z" fill="none" stroke="#182028" stroke-width="1.7" />
+    <line x1="201" y1="430" x2="359" y2="430" stroke="#182028" stroke-width="1" stroke-dasharray="4 3" opacity="0.45" />
+
+    <!-- Sculpted Fuselage & Bubble Canopy on top -->
+    <g clip-path="url(#aero-top-fuselage)">
+      <rect x="252" y="88" width="56" height="374" fill="#e4e7e9" />
+      <rect x="275" y="92" width="10" height="72" fill="#4cb3f0" opacity="0.92" />
+      <rect x="252" y="88" width="56" height="374" fill="url(#aero-gloss)" />
+    </g>
+    <path d="M 267 96 Q 280 88 293 96 L 303 156 L 302 252 L 285 456 L 275 456 L 258 252 L 257 156 Z" fill="none" stroke="#182028" stroke-width="1.8" />
+    <!-- Bubble canopy -->
+    <path d="M 264 196 Q 280 164 296 196 L 294 278 Q 280 314 266 278 Z" fill="url(#aero-canopy)" stroke="#3b536b" stroke-width="1.2" />
+    <path d="M 271 198 Q 280 180 287 198 L 286 244" fill="none" stroke="#8ec5fc" stroke-width="1.4" opacity="0.45" />
+    <rect x="277" y="388" width="6" height="68" rx="3" fill="#4cb3f0" stroke="#182028" stroke-width="1.3" />
+  </g>
+
+  <!-- SIDE PROFILE (1:1 scale, x=554..916) -->
+  <g filter="url(#soft-shadow-a)">
+    <line x1="544" y1="336" x2="928" y2="336" stroke="#2c3642" stroke-width="1.5" stroke-dasharray="6 5" />
+    <!-- Taildragger gear + streamlined wheel pant -->
+    <g stroke="#8e9aa8" stroke-width="3.2" stroke-linecap="round">
+      <line x1="654" y1="282" x2="644" y2="322" />
+      <line x1="898" y1="266" x2="908" y2="282" />
+    </g>
+    <!-- Main wheel pant -->
+    <path d="M 624 323 Q 638 311 664 316 Q 674 321 668 328 L 626 328 Q 620 327 624 323 Z" fill="#4cb3f0" stroke="#182028" stroke-width="1.4" />
+    <circle cx="645" cy="328" r="7.5" fill="#181d23" stroke="#6c7a89" stroke-width="1.8" />
+    <!-- Tailwheel -->
+    <circle cx="910" cy="285" r="5" fill="#181d23" stroke="#6c7a89" stroke-width="1.5" />
+
+    <!-- Prop & pointed spinner -->
+    <rect x="544" y="204" width="4.8" height="112" rx="2.4" fill="#2b333d" stroke="#64748b" stroke-width="1" />
+    <path d="M 554 249 Q 528 260 554 271 Z" fill="#4cb3f0" stroke="#121820" stroke-width="1.3" />
+
+    <!-- Tall Aerobatic Fin -->
+    <g clip-path="url(#aero-side-vstab)">
+      <rect x="844" y="178" width="78" height="82" fill="#4cb3f0" />
+      <rect x="844" y="178" width="78" height="82" fill="url(#aero-gloss)" />
+      <line x1="896" y1="183" x2="893" y2="254" stroke="#182028" stroke-width="1.1" opacity="0.48" />
+    </g>
+    <path d="M 848 252 L 882 184 Q 886 180 892 181 L 914 185 L 918 256 Z" fill="none" stroke="#182028" stroke-width="1.7" />
+
+    <!-- Fuselage -->
+    <g clip-path="url(#aero-side-fuselage)">
+      <rect x="550" y="236" width="370" height="52" fill="#e4e7e9" />
+      <path d="M 554 257 L 916 255 L 916 263 L 554 266 Z" fill="#4cb3f0" />
+      <rect x="550" y="236" width="370" height="52" fill="url(#aero-gloss)" />
+    </g>
+    <path d="M 554 249 Q 576 241 614 239 L 696 239 L 766 244 L 916 254 L 916 266 L 766 278 L 696 283 L 614 283 Q 576 280 554 271 Z" fill="none" stroke="#182028" stroke-width="1.8" />
+
+    <!-- Sculpted Bubble Canopy -->
+    <path d="M 622 239 Q 666 206 728 220 Q 754 227 770 244 L 622 239 Z" fill="url(#aero-canopy)" stroke="#3b536b" stroke-width="1.3" />
+    <path d="M 642 233 Q 674 214 722 223" fill="none" stroke="#8ec5fc" stroke-width="1.5" opacity="0.52" />
+    <!-- Symmetric Mid-Wing Root -->
+    <path d="M 632 260 Q 664 252 728 260 Q 664 268 632 260 Z" fill="#dce4e8" stroke="#182028" stroke-width="1.5" />
+    <!-- H-Stab side -->
+    <rect x="854" y="257" width="52" height="5" rx="2.5" fill="#dce4e8" stroke="#182028" stroke-width="1.3" />
+
+    <g transform="translate(548, 378)" fill="#8a97a6" font-family="system-ui, sans-serif" font-size="11.5">
+      <rect width="376" height="74" rx="10" fill="#131820" stroke="#24303e" stroke-width="1.2" />
+      <text x="16" y="28" fill="#cbd5e1" font-weight="600">AIRFRAME GEOMETRY · 1:1 比例校核</text>
+      <text x="16" y="52">翼展 1100 mm · 机长 920 mm · 对称中单翼 · NACA 0012</text>
+    </g>
+  </g>
+</svg>

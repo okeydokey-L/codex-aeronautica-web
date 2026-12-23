@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520">
+  <defs>
+    <clipPath id="fw-top-wing">
+      <path d="M 60 282 L 252 162 L 280 156 L 308 162 L 500 282 L 500 335 L 308 312 L 280 314 L 252 312 L 60 335 Z" />
+    </clipPath>
+    <clipPath id="fw-top-fuselage">
+      <path d="M 271 142 Q 280 132 289 142 L 308 188 L 310 264 L 296 332 L 280 338 L 264 332 L 250 264 L 252 188 Z" />
+    </clipPath>
+    <clipPath id="fw-side-fuselage">
+      <path d="M 628 268 Q 656 247 716 245 L 788 249 L 832 257 L 832 275 L 788 282 L 716 284 Q 656 283 628 274 Z" />
+    </clipPath>
+    <clipPath id="fw-side-vstab">
+      <path d="M 768 272 L 800 212 Q 804 208 810 209 L 826 213 L 820 278 L 804 282 Z" />
+    </clipPath>
+    <linearGradient id="fw-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="fw-canopy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#32506d" />
+      <stop offset="50%" stop-color="#131e29" />
+      <stop offset="100%" stop-color="#090e14" />
+    </linearGradient>
+    <pattern id="bp-grid-f" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b222b" stroke-width="1" />
+    </pattern>
+    <filter id="soft-shadow-f" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <rect width="960" height="520" fill="#0e1217" rx="16" />
+  <rect width="960" height="520" fill="url(#bp-grid-f)" rx="16" />
+
+  <g stroke="#263240" stroke-width="1" fill="none">
+    <line x1="60" y1="92" x2="500" y2="92" stroke-dasharray="3 4" />
+    <line x1="60" y1="86" x2="60" y2="98" />
+    <line x1="500" y1="86" x2="500" y2="98" />
+    <line x1="280" y1="108" x2="280" y2="394" stroke-dasharray="6 5" opacity="0.55" />
+  </g>
+  <g fill="#7d8a99" font-family="system-ui, sans-serif" font-size="11" letter-spacing="1.4">
+    <text x="36" y="36">TOP VIEW / 俯视图 · 1.0m SWEPT FPV WING</text>
+    <text x="280" y="86" text-anchor="middle" fill="#5e7085" font-size="10">SPAN 1000 mm · 28° SWEEP</text>
+    <text x="580" y="156">SIDE PROFILE / 侧视图 (1:1 同比例)</text>
+    <text x="36" y="494">ZHANYI AEROLAB · LIVERY STUDIO · REFLEX WING</text>
+  </g>
+
+  <!-- TOP VIEW (scale 440px = 1.0m, span 440px) -->
+  <g filter="url(#soft-shadow-f)">
+    <!-- Swept Flying Wing -->
+    <g clip-path="url(#fw-top-wing)">
+      <rect x="54" y="150" width="452" height="192" fill="#dce4e8" />
+      <rect x="54" y="150" width="52" height="192" fill="#4cb3f0" />
+      <rect x="454" y="150" width="52" height="192" fill="#4cb3f0" />
+      <rect x="54" y="150" width="452" height="192" fill="url(#fw-gloss)" />
+      <!-- Elevon hinge lines -->
+      <line x1="70" y1="316" x2="246" y2="296" stroke="#182028" stroke-width="1.2" opacity="0.5" />
+      <line x1="490" y1="316" x2="314" y2="296" stroke="#182028" stroke-width="1.2" opacity="0.5" />
+      <!-- Carbon spar lines -->
+      <line x1="78" y1="292" x2="252" y2="220" stroke="#182028" stroke-width="1" opacity="0.22" />
+      <line x1="482" y1="292" x2="308" y2="220" stroke="#182028" stroke-width="1" opacity="0.22" />
+      <text x="172" y="274" text-anchor="middle" fill="#121820" font-family="system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="2">ZY-001</text>
+    </g>
+    <path d="M 60 282 L 252 162 L 280 156 L 308 162 L 500 282 L 500 335 L 308 312 L 280 314 L 252 312 L 60 335 Z" fill="none" stroke="#182028" stroke-width="2" />
+
+    <!-- Twin Wingtip Winglets -->
+    <rect x="55" y="276" width="6" height="64" rx="3" fill="#4cb3f0" stroke="#182028" stroke-width="1.3" />
+    <rect x="499" y="276" width="6" height="64" rx="3" fill="#4cb3f0" stroke="#182028" stroke-width="1.3" />
+
+    <!-- Blended Center FPV Pod -->
+    <g clip-path="url(#fw-top-fuselage)">
+      <rect x="246" y="130" width="68" height="214" fill="#e4e7e9" />
+      <rect x="275" y="136" width="10" height="44" fill="#4cb3f0" opacity="0.92" />
+      <rect x="246" y="130" width="68" height="214" fill="url(#fw-gloss)" />
+    </g>
+    <path d="M 271 142 Q 280 132 289 142 L 308 188 L 310 264 L 296 332 L 280 338 L 264 332 L 250 264 L 252 188 Z" fill="none" stroke="#182028" stroke-width="1.8" />
+    <!-- FPV Camera lens & equipment hatch canopy -->
+    <rect x="274" y="128" width="12" height="8" rx="2.5" fill="#111820" stroke="#475c73" stroke-width="1" />
+    <path d="M 263 172 Q 280 152 297 172 L 299 258 Q 280 272 261 258 Z" fill="url(#fw-canopy)" stroke="#3b536b" stroke-width="1.2" />
+    <path d="M 271 174 Q 280 162 289 174 L 289 224" fill="none" stroke="#8ec5fc" stroke-width="1.3" opacity="0.45" />
+
+    <!-- Rear Pusher Motor & Propeller -->
+    <rect x="272" y="340" width="16" height="9" rx="2" fill="#3a4554" stroke="#182028" stroke-width="1.1" />
+    <ellipse cx="280" cy="354" rx="46" ry="3.4" fill="#2b333d" stroke="#64748b" stroke-width="1.1" />
+    <path d="M 274 352 Q 280 370 286 352 Z" fill="#4cb3f0" stroke="#121820" stroke-width="1.2" />
+  </g>
+
+  <!-- SIDE PROFILE (1:1 scale, length 204px: x=628..832) -->
+  <g filter="url(#soft-shadow-f)">
+    <line x1="580" y1="306" x2="906" y2="306" stroke="#2c3642" stroke-width="1.4" stroke-dasharray="6 5" />
+    <!-- Rear Pusher Motor + Prop -->
+    <rect x="835" y="259" width="8" height="14" rx="2" fill="#3a4554" stroke="#182028" stroke-width="1.1" />
+    <rect x="844" y="220" width="4.4" height="92" rx="2.2" fill="#2b333d" stroke="#64748b" stroke-width="1" />
+    <path d="M 847 260 Q 866 266 847 272 Z" fill="#4cb3f0" stroke="#121820" stroke-width="1.2" />
+
+    <!-- Center FPV Pod -->
+    <g clip-path="url(#fw-side-fuselage)">
+      <rect x="622" y="240" width="214" height="48" fill="#e4e7e9" />
+      <path d="M 628 265 L 832 262 L 832 269 L 628 271 Z" fill="#4cb3f0" />
+      <rect x="622" y="240" width="214" height="48" fill="url(#fw-gloss)" />
+    </g>
+    <path d="M 628 268 Q 656 247 716 245 L 788 249 L 832 257 L 832 275 L 788 282 L 716 284 Q 656 283 628 274 Z" fill="none" stroke="#182028" stroke-width="1.7" />
+    <!-- FPV Camera nose lens & top hatch -->
+    <rect x="620" y="264" width="9" height="9" rx="2" fill="#111820" stroke="#475c73" stroke-width="1.1" />
+    <path d="M 652 248 Q 702 232 762 244 L 762 249 L 652 249 Z" fill="url(#fw-canopy)" stroke="#3b536b" stroke-width="1.1" />
+    <path d="M 668 244 Q 702 235 742 242" fill="none" stroke="#8ec5fc" stroke-width="1.3" opacity="0.5" />
+
+    <!-- Swept Winglet (foreground in side view) -->
+    <g clip-path="url(#fw-side-vstab)">
+      <rect x="764" y="204" width="66" height="82" fill="#4cb3f0" />
+      <rect x="764" y="204" width="66" height="82" fill="url(#fw-gloss)" />
+    </g>
+    <path d="M 768 272 L 800 212 Q 804 208 810 209 L 826 213 L 820 278 L 804 282 Z" fill="none" stroke="#182028" stroke-width="1.7" />
+    <!-- Launch skid -->
+    <line x1="704" y1="286" x2="778" y2="286" stroke="#8e9aa8" stroke-width="2.6" stroke-linecap="round" />
+
+    <g transform="translate(566, 378)" fill="#8a97a6" font-family="system-ui, sans-serif" font-size="11.5">
+      <rect width="358" height="74" rx="10" fill="#131820" stroke="#24303e" stroke-width="1.2" />
+      <text x="16" y="28" fill="#cbd5e1" font-weight="600">AIRFRAME GEOMETRY · 1:1 比例校核</text>
+      <text x="16" y="52">翼展 1000 mm · 机长 455 mm · 后推飞翼 · 28° 后掠</text>
+    </g>
+  </g>
+</svg>
